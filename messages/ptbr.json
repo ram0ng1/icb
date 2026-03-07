@@ -1,0 +1,81 @@
+{
+    "person": {
+        "role": "Engenheiro de Design"
+    },
+    "newsletter": {
+        "title": "Assine a Newsletter de {firstName}",
+        "description": "Ocasionalmente escrevo about design, tecnologia e compartilho pensamentos about a interseção de criatividade e engenharia",
+        "button": "Inscrever-se"
+    },
+    "home": {
+        "label": "Início",
+        "title": "",
+        "description": "Site de portfólio exibindo meu trabalho como {role}",
+        "headline": "Engenheiro de design e construtor",
+        "subline": "Sou Selene, engenheira de design na FLY, onde crio experiências de usuário intuitivas. Nas horas vagas, construo meus próprios projetos."
+    },
+    "about": {
+        "label": "Sobre",
+        "title": "Sobre",
+        "description": "Conheça {name}, {role} de {location}",
+        "intro": {
+            "title": "Introdução",
+            "description": "Selene é uma engenheira de design baseada em Jacarta com paixão por transformar desafios complexos em soluções de design simples e elegantes. Seu trabalho abrange interfaces digitais, experiências interativas e a convergência de design e tecnologia."
+        },
+        "work": {
+            "title": "Experiência de Trabalho",
+            "experiences": {
+                "FLY": {
+                    "timeframe": "2022 - Presente",
+                    "role": "Engenheira de Design Sênior",
+                    "achievements": "Redesenhou a UI/UX da plataforma FLY, resultando em um aumento de 20% no engajamento dos usuários e tempos de carregamento 30% mais rápidos.;Liderou a integração de ferramentas de IA nos fluxos de trabalho de design, permitindo que os designers iterassem 50% mais rápido."
+                },
+                "Creativ3": {
+                    "timeframe": "2018 - 2022",
+                    "role": "Designer Líder",
+                    "achievements": "Desenvolveu um sistema de design que unificou a marca em várias plataformas, melhorando a consistência do design em 40%.;Liderou uma equipe multifuncional para lançar uma nova linha de produtos, contribuindo para um aumento de 15% na receita total da empresa."
+                }
+            }
+        },
+        "studies": {
+            "title": "Estudos",
+            "institutions": {
+                "University of Jakarta": {
+                    "description": "Estudou engenharia de software."
+                },
+                "Build the Future": {
+                    "description": "Estudou marketing online e branding pessoal."
+                }
+            }
+        },
+        "technical": {
+            "title": "Habilidades Técnicas",
+            "skills": {
+                "Figma": {
+                    "description": "Capaz de prototipar no Figma com Once UI com velocidade incomum."
+                },
+                "Nextjs": {
+                    "description": "Construindo aplicativos de próxima geração com Next.js + Once UI + Supabase."
+                }
+            }
+        }
+    },
+    "blog": {
+        "label": "Blog",
+        "title": "Escrevendo about design e tecnologia...",
+        "description": "Leia o que {name} tem feito recentemente"
+    },
+    "work": {
+        "label": "Trabalho",
+        "title": "Meus projetos",
+        "description": "Projetos de design e desenvolvimento por {name}"
+    },
+    "gallery": {
+        "label": "Galeria",
+        "title": "Minha galeria de fotos",
+        "description": "Uma coleção de fotos por {name}"
+    },
+    "projectCard": {
+        "label": "Ver no Instagram"
+    }
+}
